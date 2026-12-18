@@ -1,8 +1,8 @@
 {
   "product": "TermXterm",
   "schema": 1,
-  "version": "28.20",
-  "size": 2461842,
-  "sha256": "3eb438e74d8c84b3751eb6e7e98c1b3e832bc7c8006d76cfe1ca8461cb670e81",
-  "signature": "23b9ad046f70650f55b83517ee7a9b5830780ee8ffb221defae9c6ca6dedbafc9a467e504cb801df40ec845c68ce6ae7785397d976480bea225d0ac486ef7036"
+  "version": "28.21",
+  "size": 2471570,
+  "sha256": "7183a0c212ed970e55f9787900a42fa64a03c33a7cdff8ad2b205a5fb8434653",
+  "signature": "1310a798128ef9b3661134cdb824ebf8295fc17a7f03243045a6a8c8391675d1f4af32b3c9b89ef73baddc988e61145151dbe51483ded6bda7023bfec380bb03"
 }
