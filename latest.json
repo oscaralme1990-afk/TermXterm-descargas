@@ -1,8 +1,14 @@
 {
   "product": "TermXterm",
   "schema": 1,
-  "version": "28.34",
-  "size": 2685586,
-  "sha256": "5c2561c6f8c144416a9f33165bd8513568a5b25faba63f20a69237126d336f99",
-  "signature": "dc2b337ae21c27078a75a02e87616ece2d247013177d7741b93135d4b01f104ea8057a97410004ce84f4325e6a6789c971145131c290fe5fef4c5f875053794e"
+  "version": "28.35",
+  "size": 2714770,
+  "sha256": "b037486d30ded3a7582382afdf2c87df7acee83b1ef3797e65efc79312f57834",
+  "signature": "93f557f43faccff72abf3c80326307cd93b3dd3554a5d5e7fadc2c7a5fe821fcb527eded13b76a40a36effbb45568ef5e31acebac78d25199fb45a8727f5074f",
+  "releaseNotes": {
+    "schema": 1,
+    "size": 10948,
+    "sha256": "6fbde3590de4746d2150a82026bb95bbacad5e3c6112c429ef891b2ba993f769",
+    "signature": "52ea8be8dc79c2aedf5f3f8605ca5535158d705f3fae3ccf5b813df0662ee70d75dfae57c11eda38e6f5d43f0cc0dfc7a1d4ee25c83991066918b630469f1088"
+  }
 }
