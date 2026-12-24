@@ -1,8 +1,8 @@
 # TermXterm — descargas para Windows x64
-**Última versión: 28.33**
+**Última versión: 28.34**
 
-- [ZIP de instalación](v28.33/TermXterm-28.33-win64.zip)
-- [Paquete de actualización para la versión 28.8 o anterior compatible](v28.33/TermXterm-28.33.txupdate)
+- [ZIP de instalación](v28.34/TermXterm-28.34-win64.zip)
+- [Paquete de actualización para la versión 28.8 o anterior compatible](v28.34/TermXterm-28.34.txupdate)
 - [Manifiesto firmado](latest.json), utilizado por la opción Actualizar a partir de 28.9.
 
 El ZIP contiene ejecutable nativo Rust x64, loader WebView2 y licencias. No hay perfiles, credenciales ni código fuente privado en este repositorio. Requiere WebView2 Runtime del sistema.
@@ -10,4 +10,4 @@ En TermXterm 28.8, elige Actualizar → Elegir paquete y selecciona el archivo .
 
 Si una versión anterior muestra que está actualizada aunque exista una posterior, descarga el paquete .txupdate de esta página, cierra las pestañas de TermXterm y utiliza Actualizar → Instalar paquete local. No descomprimas el ZIP sobre tu perfil. Desde 28.12 se consulta el manifiesto sin reutilizar su URL de caché.
 
-Novedad 28.33: volver al final al escribir, pegar o interrumpir con Ctrl+C (también en emisión), y recuperar el selector de terminales visibles desde Conexiones y Herramientas.
+Novedad 28.34: abrir todas las terminales de una carpeta, con opción recursiva para subcarpetas, recuento, confirmación y omisión opcional de terminales abiertas.
